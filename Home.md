@@ -1,1 +1,1 @@
-Welcome to the achoz wiki!
+# Achoz wiki
